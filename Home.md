@@ -6,12 +6,12 @@
 <hr>
 <h2>Navigation rapide</h2>
 
-Page | Contenu
--- | --
-Home ← vous êtes ici | Vue d'ensemble, architecture, positionnement
-Quickstart | Installation, premiers pas, commandes essentielles
-Proof-Levels | Les 3 niveaux de preuve : L1 / L2 / L3 et quand les utiliser
-Regulatory-Coverage | Mapping DORA / FINMA / CSSF / ISO 27001 par contrôle
+| Page | Contenu |
+|------|---------|
+| **Home** ← vous êtes ici | Vue d'ensemble, architecture, positionnement |
+| [Quickstart](Quickstart) | Installation, premiers pas, commandes essentielles |
+| [Proof-Levels](Proof-Levels) | Les 3 niveaux de preuve : L1 / L2 / L3 et quand les utiliser |
+| [Regulatory-Coverage](Regulatory-Coverage) | Mapping DORA / FINMA / CSSF / ISO 27001 par contrôle |
 
 
 <hr>
@@ -152,4 +152,4 @@ Un rapport scellé L3 peut être présenté à un auditeur FINMA ou CSSF avec la
 
 ---
 
-*Prochaine page : [[Quickstart](https://claude.ai/chat/Quickstart)](Quickstart)*
+*➡️ [Quickstart — Installation et premiers pas](Quickstart)*
